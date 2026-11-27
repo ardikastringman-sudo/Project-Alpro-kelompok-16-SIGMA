@@ -11,7 +11,7 @@ using namespace std;
 const int MAKS_MK = 5;
 const int MAKS_MHS = 50;
 const int MAKS_DSN = 20;
-const int MAKS_ABSEN = 200;
+const int MAKS_ABSEN = 100;
 
 #define NAVY_BLUE   "\033[38;2;12;25;115m"
 #define BLUE_LIGHT  "\033[38;2;21;95;160m"
